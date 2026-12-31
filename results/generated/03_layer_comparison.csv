@@ -1,0 +1,7 @@
+config,depth,base_filters,conv_layers,params_M,val_iou,val_dice,val_accuracy,train_time_s,batch_norm,up_mode
+tutorial,2,64,11,1.883,0.4892,0.657,0.9503,309.8,-,-
+tutorial_bn,2,64,11,1.884,0.4248,0.5963,0.9513,288.7,True,-
+shallow,1,64,7,0.408,0.3057,0.4683,0.9103,207.9,True,-
+deeper,3,32,15,1.948,0.8591,0.9242,0.9885,117.8,True,-
+deepest,4,16,19,1.964,0.8037,0.8912,0.9834,68.0,True,-
+transpose,3,32,18,1.927,0.8437,0.9152,0.9872,140.8,True,transpose

@@ -1,0 +1,85 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "1. Tutorial: U-Net on synthetic data",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/01_tutorial_unet.py",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "2. Task: train/test on my data",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/02_task_train_own_data.py",
+            "args": [
+                "--data-dir",
+                "data/my_dataset"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "2b. Task: train/test on generated shapes",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/02_task_train_own_data.py",
+            "args": [
+                "--data-dir",
+                "data/shapes"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "3. Task: change layers (my data)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/03_task_change_layers.py",
+            "args": [
+                "--data-dir",
+                "data/my_dataset"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "4. Task: learning rates (my data)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/04_task_learning_rates.py",
+            "args": [
+                "--data-dir",
+                "data/my_dataset"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "5. Predict new image",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/05_predict.py",
+            "args": [
+                "--checkpoint",
+                "outputs/own_data/my_dataset/best_model.pth",
+                "--image",
+                "path/to/photo.jpg"
+            ],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Tool: make shapes dataset",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/tools/make_shapes_dataset.py",
+            "args": [],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
